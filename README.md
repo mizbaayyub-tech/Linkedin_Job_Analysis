@@ -50,4 +50,3 @@ Job postings spike initially and taper off over time, suggesting optimal timing 
 
 ---
 
-## 📁 Repository Structure
